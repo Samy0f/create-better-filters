@@ -1,0 +1,7 @@
+{
+  "screen.createbetterfilters.filterpicker.title": "Add Item to Filter",
+  "screen.createbetterfilters.filterpicker.tip": "Shift click with empty hand to open menu",
+  "screen.createbetterfilters.filterpicker.tip_clipboard": "Shift right-click with a clipboard to open menu",
+  "message.createbetterfilters.clipboard.missing": "Hold a clipboard in your main hand",
+  "message.createbetterfilters.clipboard.unsafe": "This clipboard can't be used for pasting, try another one"
+}
